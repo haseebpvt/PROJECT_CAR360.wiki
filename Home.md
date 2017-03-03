@@ -4,5 +4,5 @@ To create a paragraph, simply create a block of text that is not separated by on
 
 If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
 
-* * * * Hello
-* * * * Hey
+*  Hello
+* Hey
