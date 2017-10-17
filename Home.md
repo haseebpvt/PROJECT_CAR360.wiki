@@ -1,1 +1,1 @@
-Welcome to CAR 360 Project. We'll soon add more information on the wiki.
+Welcome to CAR 360 Project. We'll soon add more information on the Wiki.Please read FAQ for more info now.
