@@ -5,4 +5,4 @@ CAR 360 is a name of automobile review team working mainly on its [YouTube](http
 ### Why an application?
 We are planning to make an android application which can include all features of our online platforms.
 
-> Additional information will be added soon
+__`Additional information will be added soon`__
