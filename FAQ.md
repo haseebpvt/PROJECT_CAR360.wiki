@@ -4,6 +4,6 @@ CAR 360 is a name of automobile reviewing team working mainly on its [YouTube](h
 ### Why creating an application?
 We are planning to make an android application which can include all features of our online platforms.
 
-[▶ Download App On Play Store](https://play.google.com/store/apps/details?id=com.empowringup.sprouts.car360)
+_**Note:** I've currently unpublished App from play store due to missing the key store. I'll have to publish it as a new application in order to further update._
 
 _Additional information will be added soon_
